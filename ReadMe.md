@@ -63,14 +63,14 @@ An intelligent automation tool for the Aviator game, leveraging Node.js, Puppete
 
 2. **Install dependencies:**
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. **Run the bot:**
 
    You can test the bot on the live demo site:
    ```bash
-   npm run start
+   pnpm run start
    ```
 
    Or alternatively:
